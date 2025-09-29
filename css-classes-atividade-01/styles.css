@@ -1,0 +1,28 @@
+.container {
+    background-color: green;
+    font: normal 20px Arial;
+    padding: 20px;
+    color: #314610
+}
+
+.cabecalho {
+    background-color: #faebd7;
+    font: normal 32px Arial;
+    text-align: center;
+}
+
+.titulo {
+    font: normal 50px Arial;
+    font-weight: bold;
+    color: #228b22;
+}
+
+.subtitulo {
+    color: #506550;
+}
+
+.conteudo {
+    color: #E4005A;
+    font: normal 30px Arial;
+    background-color: #939b94;
+}
